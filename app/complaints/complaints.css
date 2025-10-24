@@ -1,0 +1,36 @@
+.admin-container {
+    background: linear-gradient(to bottom, #ffffff, #d9fdd3);
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.admin-title {
+    font-size: 36px;
+    text-align: center;
+    color: #2E8B57;
+    margin-bottom: 20px;
+}
+
+.complaint-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+
+.complaint-table th, .complaint-table td {
+    padding: 12px;
+    border: 2px solid #3CB371;
+    text-align: center;
+}
+
+.complaint-table th {
+    background-color: #3CB371;
+    color: white;
+}
+
+.complaint-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
